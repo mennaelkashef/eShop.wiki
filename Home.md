@@ -1,1 +1,1 @@
-![GitHub Logo](https://akns-images.eonline.com/eol_images/Entire_Site/20121016/634.mm.cm.111612_copy.jpg?fit=inside|900:auto&output-quality=90)
+[![GitHub Logo](https://akns-images.eonline.com/eol_images/Entire_Site/20121016/634.mm.cm.111612_copy.jpg?fit=inside|900:auto&output-quality=90)](https://guides.github.com/features/mastering-markdown/)
